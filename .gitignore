@@ -3,3 +3,40 @@ slack_config.json
 *.log
 daily.log
 launchd.*.log
+
+# ── 다른 컴퓨터 동기화용 공통 제외 규칙 (비밀정보·설치물·대용량) ──
+# 비밀번호·토큰·키
+.env
+.env.*
+*.env
+*.env.*
+config.env
+.token
+*.token
+*secret*
+*credential*
+*.pem
+*.key
+# 브라우저 로그인 정보(쿠키)
+*profile*/
+chrome-profile/
+chromium_profile/
+User Data/
+chrome_data/
+_tmp/chp/
+Cookies*
+Trust Tokens*
+Login Data*
+Web Data*
+# 설치물(다른 컴퓨터에서 다시 설치)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vercel/
+# 윈도우 잡파일
+Thumbs.db
+desktop.ini
+~$*
+# 대용량(90MB 초과) 파일은 아래에 자동 추가됨
